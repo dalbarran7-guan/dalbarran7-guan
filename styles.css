@@ -11057,3 +11057,16 @@ section {
     line-height: 1.9;
     margin-bottom: 18px;
 }
+.project-card {
+    border: 1px solid #e9ecef;
+    margin-bottom: 55px;
+}
+
+.project-content {
+    padding: 35px;
+}
+
+.map-container {
+    background: #ffffff;
+    padding: 25px;
+}
